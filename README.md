@@ -165,10 +165,10 @@ A successful verification run should complete the selected test, report the expe
 **Note:** Test configuration, transaction counting, BFM timing and coverage-bin declarations must be validated before treating the simulation result as passing.
 
 ## Tools
+- **QuestaSim** – SystemVerilog compilation, simulation and debugging
+- **SystemVerilog** – DUT and verification testbench development
+- **Git and GitHub** – Source code management and project documentation
 
-- SystemVerilog
-- EDA simulator compatible with SystemVerilog
-- Git and GitHub for project version control
 
 ## Author
 
